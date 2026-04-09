@@ -40,7 +40,7 @@ export function ExtractPanelCard({ statement }: ExtractPanelCardProps) {
     queryKey: ["all-client-invoices", statement.sender_iin],
     queryFn: async () => {
       const data = await invoicesAPI.getAllClientInvoices(statement.sender_iin);
-      data.forEach((item) => {
+      data.forEach((item: any) => {
         item.label = `Платеж на сумму ${item.amount} ${item.currency}`;
       });
       return data;

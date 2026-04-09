@@ -1,0 +1,20 @@
+services:
+  backend:
+    build: ./backend
+    restart: always
+    volumes:
+      - ./backend/database:/app/backend/database
+
+  frontend:
+    build: ./frontend
+    restart: always
+    volumes:
+      - ./nginx/conf/pm.conf:/etc/nginx/nginx.conf
+    ports:
+      - "80:80"
+      - "443:443"
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:

@@ -66,7 +66,7 @@ export function AuditLogPanel() {
 
             return (
               <ul style={{ margin: 0, paddingLeft: 16 }}>
-                {row.invoices.map((inv) => (
+                {row.invoices.map((inv: any) => (
                   <li key={inv.invoiceId}>
                     {inv.invoiceId} —{" "}
                     {new Intl.NumberFormat("ru-RU", {

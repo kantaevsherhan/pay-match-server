@@ -23,11 +23,6 @@ export function InvoicesPanel() {
         tableStyle={{ minWidth: "50rem" }}
       >
         <Column
-          field="id"
-          header="Айди"
-        />
-
-        <Column
           field="client_id"
           header="Клиент"
         />

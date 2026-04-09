@@ -22,10 +22,6 @@ export function ClientsPanel() {
         tableStyle={{ minWidth: "50rem" }}
       >
         <Column
-          field="id"
-          header="Айди"
-        ></Column>
-        <Column
           field="name"
           header="Имя"
         ></Column>
